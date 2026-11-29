@@ -1,6 +1,11 @@
 # GhostType
 
+[![CI](https://github.com/Suats7/ghosttype/actions/workflows/ci.yml/badge.svg)](https://github.com/Suats7/ghosttype/actions/workflows/ci.yml)
+[![Deploy Pages](https://github.com/Suats7/ghosttype/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Suats7/ghosttype/actions/workflows/deploy-pages.yml)
+
 **GhostType**, yalnızca doğru parolayı bilmenin yetmediği; kullanıcının **tuşa basılı tutma süresi (dwell time)**, **tuşlar arası geçiş ritmi (digraph DD & flight time)** ve **rollover imzasını** milisaniye hassasiyetinde analiz ederek yetkisiz kişileri ve botları yakalayan **%100 tarayıcı-içi klavye biyometrisi laboratuvarıdır**.
+
+Canlı Demo: **https://suats7.github.io/ghosttype/**
 
 ---
 
